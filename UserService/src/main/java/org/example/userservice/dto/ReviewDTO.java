@@ -12,6 +12,9 @@ public class ReviewDTO {
     @NotNull
     private Double rating;
 
+    @NotNull
+    private String username;  // после того как сделаю авторизацию доставать пользователя через токен и тд todo
+
 
     public Double getRating() {
         return rating;
@@ -27,5 +30,14 @@ public class ReviewDTO {
 
     public void setText(String text) {
         this.text = text;
+    }
+
+
+    public String getUsername() {
+        return username;
+    }
+
+    public void setUsername(String username) {
+        this.username = username;
     }
 }

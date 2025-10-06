@@ -30,6 +30,11 @@ public class OrderStatusService {
         return orderStatusRepo.findById(id);
     }
 
+    public Optional<OrderStatus> findByTitle(String title)
+    {
+        return orderStatusRepo.findByTitle(title);
+    }
+
     @Transactional
     public void save(OrderStatus orderStatus)
     {

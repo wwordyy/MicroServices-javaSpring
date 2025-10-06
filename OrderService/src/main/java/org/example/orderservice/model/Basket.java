@@ -19,6 +19,16 @@ public class Basket {
     @OneToMany(mappedBy = "basket", cascade = CascadeType.ALL)
     private List<ProductInBasket> products;
 
+    @OneToMany(mappedBy = "basket", cascade = CascadeType.ALL)
+    private List<Order> orders;
+
+    public Basket(int user)
+    {
+        this.user = user;
+    }
+
+    public Basket() {}
+
 
     public int getUser() {
         return user;
@@ -42,5 +52,22 @@ public class Basket {
 
     public void setProducts(List<ProductInBasket> products) {
         this.products = products;
+    }
+
+    @Override
+    public String toString() {
+        return "Basket{" +
+                "id=" + id +
+                ", user=" + user +
+                ", products=" + products +
+                '}';
+    }
+
+    public List<Order> getOrders() {
+        return orders;
+    }
+
+    public void setOrders(List<Order> orders) {
+        this.orders = orders;
     }
 }

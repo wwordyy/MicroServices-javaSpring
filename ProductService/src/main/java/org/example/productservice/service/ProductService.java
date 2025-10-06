@@ -6,6 +6,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
@@ -47,5 +48,20 @@ public class ProductService{
     public void update(Product Product, int idUpd) {
         Product.setId(idUpd);
         productRepo.save(Product);
+    }
+
+    public List<Product> getProductsCurrentBasket(List<Integer> productId) {
+
+        List<Product> products = new ArrayList<>();
+
+        productRepo.findAll().forEach(product -> {
+            if (productId.contains(product.getId())) {
+                products.add(product);
+            }
+        });
+
+        return products;
+
+
     }
 }

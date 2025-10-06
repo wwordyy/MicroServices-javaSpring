@@ -28,6 +28,13 @@ public class Cheque {
     @JoinColumn(name = "order_id", referencedColumnName = "ID_order")
     private Order order;
 
+    public Cheque() {}
+
+    public Cheque(Long totalPrice, LocalDateTime checkIssueDate, Order order) {
+        this.totalPrice = totalPrice;
+        this.checkIssueDate = checkIssueDate;
+        this.order = order;
+    }
 
     public int getId() {
         return id;

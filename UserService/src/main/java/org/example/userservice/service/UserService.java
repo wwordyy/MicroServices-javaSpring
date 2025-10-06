@@ -1,9 +1,12 @@
 package org.example.userservice.service;
 
-import jakarta.persistence.Entity;
+import org.example.userservice.client.BasketClient;
+import org.example.userservice.dto.BasketDTO;
+import org.example.userservice.dto.ResponseBasketDTO;
 import org.example.userservice.model.User;
 import org.example.userservice.repository.UserRepo;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -16,16 +19,18 @@ public class UserService {
 
     private final UserRepo userRepo;
 
+    private final RoleService roleService;
+
+    private final BasketClient basketClient;
+
 
     @Autowired
-    public UserService(UserRepo userRepo) {
+    public UserService(UserRepo userRepo, RoleService roleService, BasketClient basketClient) {
         this.userRepo = userRepo;
+        this.roleService = roleService;
+        this.basketClient = basketClient;
     }
 
-    public List<User> findAll()
-    {
-        return userRepo.findAll();
-    }
 
     public Optional<User> findById(int id)
     {
@@ -39,8 +44,22 @@ public class UserService {
 
 
     @Transactional
-    public void save(User user)
+    public User save(User user)
     {
-        userRepo.save(user);
+        user.setRole(roleService.findByTitle("user").get());
+
+        return userRepo.save(user);
+    }
+
+    public ResponseBasketDTO getBasketForUser(int userId)
+    {
+        return basketClient.getBasket(userId);
+    }
+
+    public ResponseBasketDTO createBasketForUser(User user)
+    {
+        System.out.println("USER ID: " + user.getId());
+        return basketClient.createBasket(user.getId());
+
     }
 }

@@ -6,7 +6,8 @@ import jakarta.validation.constraints.Size;
 
 public class ProductDTO {
 
-
+    @NotNull
+    private Integer id;
 
     @Min(value = 0, message = "Поле должно быть больше 0!!!")
     @NotNull
@@ -75,5 +76,13 @@ public class ProductDTO {
 
     public void setProductDescription(@Size(min = 5, message = "Количество символов должно быть больше 5!!!") @NotNull String productDescription) {
         this.productDescription = productDescription;
+    }
+
+    public @NotNull Integer getId() {
+        return id;
+    }
+
+    public void setId(@NotNull Integer id) {
+        this.id = id;
     }
 }

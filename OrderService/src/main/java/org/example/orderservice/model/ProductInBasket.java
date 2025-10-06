@@ -14,12 +14,24 @@ public class ProductInBasket {
     @Column(name = "product_id")
     private int product;
 
+    private double price;
 
     @ManyToOne
     @JoinColumn(
             name = "basket_id", referencedColumnName = "ID_basket"
     )
     private Basket basket;
+
+
+    public ProductInBasket() {}
+
+
+    public ProductInBasket(int product, Basket basket, Double price) {
+        this.product = product;
+        this.basket = basket;
+        this.price = price;
+    }
+
 
     public Basket getBasket() {
         return basket;
@@ -43,5 +55,22 @@ public class ProductInBasket {
 
     public void setId(int id) {
         this.id = id;
+    }
+
+
+    public double getPrice() {
+        return price;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+
+    @Override
+    public String toString() {
+        return "ProductInBasket{" +
+                "id=" + id +
+                ", price=" + price +
+                '}';
     }
 }

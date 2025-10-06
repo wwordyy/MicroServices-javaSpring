@@ -21,7 +21,7 @@ public class Order {
     @CreationTimestamp
     private LocalDateTime orderDate;
 
-    @OneToOne(cascade = CascadeType.ALL)
+    @ManyToOne(cascade = CascadeType.ALL)
     @JoinColumn(name = "basket_id", referencedColumnName = "ID_basket")
     private Basket basket;
 
@@ -33,6 +33,15 @@ public class Order {
     @OneToOne(cascade = CascadeType.ALL)
     private Cheque cheque;
 
+
+    public Order() {}
+
+    public Order(int orderNumber, Basket basket, OrderStatus status) {
+        this.orderNumber = orderNumber;
+        this.basket = basket;
+        this.status = status;
+        this.cheque = new Cheque();
+    }
 
     public Basket getBasket() {
         return basket;
