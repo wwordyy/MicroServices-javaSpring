@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+}
+
+.wrapper-header{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    font-size: 35px;
+     font-family: 'TT Travels Black';
+}
+
+#content-container{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#content-container form{
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'TT Travels Regular';
+     box-shadow: 3px 3px 30px rgba(0, 0, 0, 0.1);
+     border-radius: 30px;
+     padding-bottom: 0.5rem;
+     height: 90%;
+}
+
+form input{
+        width: 85%;
+    height: 40px;
+    background-color: rgb(245, 245, 245);
+    border-radius: 20px;
+    border: 1px solid grey;
+    padding-left: 10px;
+}
+
+form label{
+    padding-top: 1rem;
+      font-family: 'TT Travels Black';
+      font-size: 16px;
+}   
+
+
+#login-btn, button{
+    width: 250px;
+    height: 35px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#login-btn:hover{
+    background-color: black;
+    color: white;
+}
+
+form a{
+    color: #8A2BE2;
+    text-decoration: none;
+    
+}
+
+a:hover{
+    color: black;
+    text-decoration: underline solid 1px grey;
+}
+
+

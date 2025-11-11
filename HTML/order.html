@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/order/order.css">
+    <link rel="stylesheet" href="/CSS/main/footer.css">
+    <title>Заказ</title>
+</head>
+<body>
+    
+    <div id="content-container">
+        <div class="header-order">
+                <h1>Заказ</h1>
+        </div>
+
+        <div class="wrapper-content">
+
+            <p>Статус заказа: <span id="status-order">Ожидает оплаты</span></p>
+            <p>Сумма заказа: <span id="sum-order">123431</span>  ₽</p>
+
+        
+
+            <input type="email" id="user-email" placeholder="Введите email для отправки чека"/>
+
+            <div class="wrapper-btn">
+                <button id="btn-create-check">Оформить заказ</button>   
+
+                 <span class="spinner" style="display:none;"></span>
+            </div>
+        </div>
+    </div>
+
+
+        <section class="wrapper-footer">
+        <div class="footer">
+            <div class="block-content-footer" id="footer-logo">
+                <span>TechnoMir</span>
+            </div>
+
+              <div class="block-content-footer" id="adress">
+                <span>г. Москва, ул. Тверская, дом 9</span>
+              </div>
+
+               <div class="block-content-footer" id="social-media">
+                <img src="/IMAGES/footer/vk.png" alt="" >
+                <img src="/IMAGES/footer/tg.png" alt="">
+                <img src="/IMAGES/footer/insta.png" alt="">
+               </div>
+   
+
+        </div>
+
+    </section>
+
+    <script src="/JS/order.js"></script>
+</body>
+</html>

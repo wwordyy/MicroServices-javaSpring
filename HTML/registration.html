@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/security/security.css">
+    <link rel="stylesheet" href="/CSS/main/footer.css">
+    <title>Registration</title>
+</head>
+<body>
+
+    <div class="wrapper-header">
+        <h1>Регистрация</h1>
+    </div>
+
+    <div id="content-container">
+
+
+        
+<form th:method="POST" id="form">
+    <label for="login">ЛОГИН</label>
+    <input type="text"  id=login placeholder="Введите новый логин" required />
+
+    <br/>
+
+    <label for="password">ПАРОЛЬ</label>
+    <input type="text"  id="password" placeholder="Введите новый пароль" required />
+
+    <br/>
+    <a href="/auth/login" id="a-auth">Аутентификация</a>
+    <br/>
+    <button type="submit" id="btn-registration">Зарегистрироваться</button>
+</form>
+
+    </div>
+
+        <section class="wrapper-footer">
+        <div class="footer">
+            <div class="block-content-footer" id="footer-logo">
+                <span id="logo">TechnoMir</span>
+            </div>
+
+              <div class="block-content-footer" id="adress">
+                <span>г. Москва, ул. Тверская, дом 9</span>
+              </div>
+
+               <div class="block-content-footer" id="social-media">
+                <img src="/IMAGES/footer/vk.png" alt="" >
+                <img src="/IMAGES/footer/tg.png" alt="">
+                <img src="/IMAGES/footer/insta.png" alt="">
+               </div>
+   
+
+        </div>
+
+    </section>
+
+
+
+    <script src="/JS/registration.js"></script>
+</body>
+</html>

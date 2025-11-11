@@ -1,0 +1,66 @@
+.wrapper-footer{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 1);
+}
+
+.footer{
+    width: 92%;
+    height: 100%;
+    display: flex;
+    gap: 3rem;
+
+}
+
+.block-content-footer{
+    width: 25%;
+    height: 100%;
+
+}
+
+
+
+#footer-logo{
+    display: flex;
+    align-items: center;
+}
+
+#footer-logo span{
+      font-family: 'Berkshire Swash';
+      font-size: 40px;
+      cursor: pointer;
+}
+
+#social-media{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.block-content-footer img{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+
+}
+
+
+#adress{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+#adress span{
+    font-family: 'TT Travels Regular';
+    font-size: 15px;
+    text-decoration: underline grey solid 1px;
+}
+
